@@ -15,7 +15,7 @@ I like figuring out how systems fit together and how to keep them secure. Throug
 | Project | What it is | Tools |
 |---|---|---|
 | [**Nonprofit Network Design**](https://github.com/jonathan-donis/nonprofit-network-design) | Secure, server-free network for a 45-user nonprofit. I was the systems and security lead. | Cisco Meraki · VLANs · NIST CSF 2.0 |
-| [**Patient Treatment Database**](https://github.com/jonathan-donis/patient-treatment-database) | 7-table medical practice database with full referential integrity | SQL Server · T-SQL |
+| [**Patient Treatment Database**](https://github.com/jonathan-donis/patient-treatment-database) | 7-table medical practice database with full referential integrity | SQL Server · T-SQL · VS Code |
 | [**IT Project Capstone**](https://github.com/jonathan-donis/it-project-capstone) | 10-day cloud system upgrade plan: charter, WBS, Gantt, $43.7K budget, risk register | Microsoft Project |
 | [**Database Coursework**](https://github.com/jonathan-donis/database-coursework) | Four more database projects, from ER model to working SQL | MySQL · SQL Server |
 | [**Cybersecurity Research**](https://github.com/jonathan-donis/cybersecurity-research) | Papers on AI in intrusion detection and core security techniques | Research · Writing |
